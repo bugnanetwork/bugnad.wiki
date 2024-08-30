@@ -1,4 +1,4 @@
-## Introduction
+## KRC721
 
 **KRC721: A Non-Fungible Token Standard for Bugna**
 
